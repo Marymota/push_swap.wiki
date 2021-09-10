@@ -1,7 +1,7 @@
 Welcome to the push_swap wiki!
 
 # Setup
-### push_swap
+## push_swap
 - [x] Initiate stacks
 
 ### valid_arguments
